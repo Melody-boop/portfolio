@@ -32,22 +32,6 @@ The codebase is kept lightweight and organized with zero extra clutter:
 - `app.js` - The JavaScript logic behind the theme switch and task manager.
 - `README.md` - Project documentation (this file!).
 
----
-
-## 🚀 How to Run This Project Locally
-
-If you want to view or test this codebase on your own computer:
-
-1. **Clone the project repository:**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Navigate into the project folder:**
-   ```bash
-   cd YOUR_REPO_NAME
-   ```
-3. **Open the site:**
-   Simply double-click the `index.html` file to open it in any modern browser, or run it via the VS Code **Live Server** extension.
 
 ---
 
